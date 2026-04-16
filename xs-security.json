@@ -1,0 +1,28 @@
+{
+  "xsappname": "mi_proyecto_fullstack",
+  "tenant-mode": "dedicated",
+  "oauth2-configuration": {
+    "redirect-uris": [
+      "https://6f8e5eb7trial-dev-mi-proyecto-ui.cfapps.us10-001.hana.ondemand.com/**",
+      "https://*.cfapps.us10-001.hana.ondemand.com/**"
+    ]
+  },
+  "scopes": [
+    { "name": "$XSAPPNAME.Viewer", "description": "Ver productos" },
+    { "name": "$XSAPPNAME.Admin",  "description": "Gestionar productos" }
+  ],
+  "role-templates": [
+    { "name": "Viewer", "scope-references": ["$XSAPPNAME.Viewer"] },
+    { "name": "Admin",  "scope-references": ["$XSAPPNAME.Admin"] }
+  ],
+  "role-collections": [
+    {
+      "name": "Proyecto-Viewer",
+      "role-template-references": ["$XSAPPNAME.Viewer"]
+    },
+    {
+      "name": "Proyecto-Admin",
+      "role-template-references": ["$XSAPPNAME.Admin"]
+    }
+  ]
+}

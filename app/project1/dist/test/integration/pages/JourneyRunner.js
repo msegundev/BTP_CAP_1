@@ -1,0 +1,2 @@
+sap.ui.define(["sap/fe/test/JourneyRunner","project1/test/integration/pages/ProductosList","project1/test/integration/pages/ProductosObjectPage"],function(e,t,r){"use strict";var s=new e({launchUrl:sap.ui.require.toUrl("project1")+"/test/flp.html#app-preview",pages:{onTheProductosList:t,onTheProductosObjectPage:r},async:true});return s});
+//# sourceMappingURL=JourneyRunner.js.map

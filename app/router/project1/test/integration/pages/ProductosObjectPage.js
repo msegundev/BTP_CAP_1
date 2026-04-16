@@ -1,0 +1,2 @@
+sap.ui.define(["sap/fe/test/ObjectPage"],function(t){"use strict";var e={actions:{},assertions:{}};return new t({appId:"project1",componentId:"ProductosObjectPage",contextPath:"/Productos"},e)});
+//# sourceMappingURL=ProductosObjectPage.js.map
